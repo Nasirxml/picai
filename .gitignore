@@ -2,3 +2,5 @@ node_modules/
 .picai_session.json
 output/
 accounts/
+.env
+*.log
