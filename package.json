@@ -1,7 +1,7 @@
 {
-  "name": "picai-cli",
+  "name": "picai",
   "version": "1.0.0",
-  "description": "Node.js CLI & client for generating AI images via PicAI.com",
+  "description": "Node.jsclient for generating AI images via PicAI.com",
   "type": "module",
   "main": "src/picaiClient.js",
   "bin": {
@@ -18,8 +18,5 @@
     "test:tools": "node scripts/testTools.js --tool remove-bg --tool upscale",
     "register": "node src/cli.js --auto-register",
     "register:batch": "node src/autoRegister.js --count 5"
-  },
-  "engines": {
-    "node": ">=20.0.0"
   }
 }
