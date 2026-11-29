@@ -1,6 +1,6 @@
 # PicAI Image Generator
 
-Toolkit Node.js (ESM, zero dependency — pakai `fetch` bawaan Node 20+) untuk [https://picai.com/](https://picai.com/): REST API dengan pool akun otomatis, CLI, dan modul.
+Toolkit Node.js (ESM, zero dependency — pakai `fetch` bawaan Node 22+) untuk [https://picai.com/](https://picai.com/): REST API dengan pool akun otomatis, CLI, dan modul.
 
 Tiga lapis:
 - **REST API** (`src/server.js`) — mode utama: rotasi akun, auto-register via email sementara, auto-purge akun habis.
