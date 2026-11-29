@@ -9,7 +9,7 @@ Tiga lapis:
 
 ## Persyaratan
 
-- Node.js v20+ (sudah diuji di Node.js v22)
+- Node.js v22+
 - Tidak perlu `npm install` (0 dependency eksternal)
 
 ## REST API (mode utama)
@@ -390,3 +390,10 @@ output/             hasil generate, edits/, tools/ (gitignored)
 - Praktisnya satu jendela cooldown menghasilkan belasan akun; mengisi 50 akun butuh beberapa jam dan itu memang perilaku server, bukan bug tool. `ensureSize()` jalan di background dengan `INITIAL_ACCOUNTS=50`.
 - Model bisa rusak di hulu (contoh `rembg-enhance`) — jangan diasumsikan bug lokal, cek `endpoint` di katalog dulu.
 - Job gagal tidak memotong kredit.
+
+---
+
+## 📄 Lisensi
+
+Distributed under the **MIT License**.  
+Developed with ❤️ by [Nasirxml](https://github.com/Nasirxml).
